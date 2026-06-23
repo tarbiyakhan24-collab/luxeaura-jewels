@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Production Build
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor Directories and Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Vite
+vite.svg
+
+# Coverage
+coverage/
+
+# Temporary Files
+tmp/
+temp/
+
+# Lock Files (Optional - Keep if working in a team)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
